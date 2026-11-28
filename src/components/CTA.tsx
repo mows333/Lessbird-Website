@@ -1,5 +1,5 @@
 const APP_STORE_URL =
-  "https://apps.apple.com/de/app/lessbird/id6756632556?l=en-GB";
+  "https://apps.apple.com/de/app/id6756632556?l=en-GB";
 
 export default function CTA() {
   return (
@@ -13,7 +13,7 @@ export default function CTA() {
           of your subscriptions.
         </h2>
         <p className="mt-5 text-[15px] leading-relaxed text-muted">
-          Lessbird is free to start. Add every subscription you have in
+          Molt is free to start. Add your first five subscriptions in
           minutes and see exactly where your money flies each month.
         </p>
 

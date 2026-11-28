@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Lessbird — Track where your money fly",
+  title: "Molt — Track where your money flies",
   description:
-    "Lessbird is your intelligent companion in the subscription jungle. Track every subscription, never miss a renewal, and see your monthly fixed costs at a glance.",
+    "Molt is your intelligent companion in the subscription jungle. Scan a receipt and it reads itself, track every subscription, and see your monthly fixed costs at a glance.",
 };
 
 export default function RootLayout({

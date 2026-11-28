@@ -1,7 +1,7 @@
-# Lessbird — Website
+# Molt — Website
 
-Marketing landing page for **Lessbird**, the iOS subscription manager.
-[App Store](https://apps.apple.com/de/app/lessbird/id6756632556)
+Marketing landing page for **Molt**, the iOS subscription and expense manager.
+[App Store](https://apps.apple.com/de/app/id6756632556)
 
 Built with Next.js (App Router), TypeScript and Tailwind CSS v4.
 

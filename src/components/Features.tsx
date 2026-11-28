@@ -44,9 +44,9 @@ const cards: Card[] = [
   },
   {
     index: "04",
-    label: "Lessbird Pro",
-    title: "Analytics, projections, export.",
-    blurb: "Weekly and yearly plans folded into one monthly number.",
+    label: "Molt Premium",
+    title: "Scan a receipt, done.",
+    blurb: "Merchant, amount, date and VAT are read automatically.",
     span: "lg:col-span-7",
     accent: "124, 107, 255",
     visual: <AnalyticsMockup />,

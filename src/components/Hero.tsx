@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 const APP_STORE_URL =
-  "https://apps.apple.com/de/app/lessbird/id6756632556?l=en-GB";
+  "https://apps.apple.com/de/app/id6756632556?l=en-GB";
 
 export default function Hero() {
   return (
@@ -12,7 +12,7 @@ export default function Hero() {
 
         <div className="relative flex items-center justify-between px-6 pt-6 sm:px-10 sm:pt-7">
           <span className="font-black-tight text-lg tracking-[-0.03em]">
-            Lessbird
+            Molt
           </span>
           <a
             href={APP_STORE_URL}
@@ -47,7 +47,7 @@ export default function Hero() {
 
         <Image
           src="/Hero-Hand.png"
-          alt="Hand holding a phone showing the Lessbird app logo"
+          alt="Hand holding a phone showing the Molt app logo"
           width={1260}
           height={811}
           priority

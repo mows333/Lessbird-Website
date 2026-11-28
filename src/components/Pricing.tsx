@@ -4,7 +4,7 @@ import { useState } from "react";
 import Reveal from "./Reveal";
 
 const APP_STORE_URL =
-  "https://apps.apple.com/de/app/lessbird/id6756632556?l=en-GB";
+  "https://apps.apple.com/de/app/id6756632556?l=en-GB";
 
 type Plan = {
   id: string;
@@ -18,37 +18,29 @@ type Plan = {
 
 const plans: Plan[] = [
   {
-    id: "quarter",
-    name: "3 Months",
-    price: "6,99 €",
-    cadence: "every 3 months",
-    perMonth: "2,33 € / month",
-    angle: "Shortest commitment — good for trying Pro out.",
+    id: "month",
+    name: "1 Month",
+    price: "3,99 €",
+    cadence: "per month",
+    perMonth: "3,99 € / month",
+    angle: "Cancel any time — good for trying Premium out.",
   },
   {
     id: "year",
     name: "1 Year",
-    price: "14,99 €",
+    price: "29,99 €",
     cadence: "per year",
-    perMonth: "1,25 € / month",
-    angle: "Costs 46% less per month than the 3-month plan.",
+    perMonth: "2,50 € / month",
+    angle: "Costs 37% less per month than paying monthly.",
     badge: "Best value",
-  },
-  {
-    id: "lifetime",
-    name: "Lifetime",
-    price: "24,99 €",
-    cadence: "one-time",
-    perMonth: "pays off after 20 months",
-    angle: "Cheaper than yearly from month 20 onward.",
   },
 ];
 
 const included = [
+  "Receipt scanning with AI — merchant, amount, date and VAT",
+  "Unlimited subscriptions (5 are free)",
   "Detailed statistics & spending analytics",
-  "Weekly and yearly plans as one monthly number",
-  "CSV export for Excel or your accountant",
-  "Unlimited subscriptions & Spaces",
+  "PDF and CSV export for Excel or your accountant",
 ];
 
 export default function Pricing() {
@@ -93,7 +85,7 @@ export default function Pricing() {
                 </ul>
 
                 <p className="mt-10 border-t border-white/[0.07] pt-6 text-sm leading-relaxed text-muted">
-                  The plans differ only in how long you commit. Lessbird itself
+                  The plans differ only in how long you commit. Molt itself
                   is free to start, and every purchase runs through the App
                   Store.
                 </p>
@@ -105,7 +97,7 @@ export default function Pricing() {
             <div className="flex h-full flex-col rounded-[1.75rem] bg-[#08080a] p-8 ring-1 ring-white/[0.07] sm:p-10">
               <div
                 role="radiogroup"
-                aria-label="Choose a Lessbird Pro plan"
+                aria-label="Choose a Molt Premium plan"
                 className="flex flex-col gap-2.5"
               >
                 {plans.map((plan) => {
