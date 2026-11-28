@@ -15,17 +15,15 @@ const columns = [
   {
     title: "Legal",
     links: [
-      { label: "Impressum", href: "https://dotiy.de/legal" },
-      { label: "Datenschutz", href: "https://dotiy.de/datenschutz" },
+      { label: "Impressum", href: "/legal" },
+      { label: "Datenschutz", href: "/legal/privacy" },
+      { label: "Nutzungsbedingungen", href: "/legal/terms" },
     ],
   },
   {
     title: "Support",
     links: [
-      {
-        label: "Help centre",
-        href: "https://legal.dotiy.de/lessbird/support.html",
-      },
+      { label: "Help centre", href: "/support" },
       { label: "hello@dotiy.de", href: "mailto:hello@dotiy.de" },
     ],
   },
