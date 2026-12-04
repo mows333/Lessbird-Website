@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CookieSettingsButton from "./CookieSettingsButton";
+import MoltLogo from "./ui/MoltLogo";
 import { href, locales, type Locale } from "@/i18n/config";
 import { APP_STORE_URL, CONTACT_EMAIL } from "@/lib/site";
 import type { Dictionary } from "@/i18n/dictionaries/en";
@@ -51,7 +52,7 @@ export default function Footer({ locale, dict, path }: Props) {
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
         <div className="flex flex-col gap-10 sm:flex-row sm:justify-between sm:gap-12">
           <div className="max-w-xs">
-            <span className="font-black-tight text-[19px]">Molt</span>
+            <MoltLogo className="h-[26px] w-auto" />
             <p className="mt-3 text-[15px] leading-relaxed text-muted">
               {dict.footer.tagline}
             </p>

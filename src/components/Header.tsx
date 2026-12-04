@@ -1,11 +1,13 @@
 import Link from "next/link";
 import LanguageSwitcher from "./LanguageSwitcher";
+import MoltLogo from "./ui/MoltLogo";
 import { href, type Locale } from "@/i18n/config";
 import { APP_STORE_URL } from "@/lib/site";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 
-/** Schmale Kopfzeile mit Haarlinie: Wortmarke links, zwei Anker in der
- *  Mitte, Sprache und der schwarze Knopf rechts. */
+/** Schmale Kopfzeile ohne Trennlinie: die Marke links, zwei Anker in der
+ *  Mitte, Sprache und der schwarze Knopf rechts. Der Hero bringt seine
+ *  eigene Linie mit, eine zweite darüber wäre eine Linie zu viel. */
 export default function Header({
   locale,
   dict,
@@ -19,10 +21,10 @@ export default function Header({
   const onHome = path === "/";
 
   return (
-    <header className="border-b border-line">
+    <header>
       <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-6 px-5 py-4 sm:px-10">
-        <Link href={home} className="font-black-tight text-[17px]">
-          Molt
+        <Link href={home} aria-label="Molt" className="shrink-0">
+          <MoltLogo className="h-[22px] w-auto" />
         </Link>
 
         {onHome && (
