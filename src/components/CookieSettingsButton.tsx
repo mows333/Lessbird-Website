@@ -6,14 +6,14 @@ declare global {
   }
 }
 
-export default function CookieSettingsButton() {
+export default function CookieSettingsButton({ label }: { label: string }) {
   return (
     <button
       type="button"
       onClick={() => window.Cookiebot?.renew()}
-      className="text-left text-sm text-white/70 transition hover:text-white"
+      className="flex min-h-[40px] items-center text-left text-[15px] text-muted transition hover:text-foreground"
     >
-      Cookie settings
+      {label}
     </button>
   );
 }

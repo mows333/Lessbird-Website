@@ -1,34 +1,32 @@
-const APP_STORE_URL =
-  "https://apps.apple.com/de/app/id6756632556?l=en-GB";
+import Lines from "../ui/Lines";
+import { APP_STORE_URL } from "@/lib/site";
+import type { Dictionary } from "@/i18n/dictionaries/en";
 
-export default function CTA() {
+export default function FinalCTA({ dict }: { dict: Dictionary }) {
   return (
     <section className="relative overflow-hidden bg-bg py-24 sm:py-32">
       <div className="bg-radial-glow absolute inset-x-0 bottom-0 h-full opacity-80" />
 
       <div className="relative mx-auto max-w-2xl px-6 text-center sm:px-8">
         <h2 className="font-black-tight text-balance text-3xl sm:text-5xl md:leading-[102.9%] md:tracking-[-0.06em]">
-          Stop losing track
-          <br />
-          of your subscriptions.
+          <Lines text={dict.cta.title} />
         </h2>
         <p className="mt-5 text-[15px] leading-relaxed text-muted">
-          Molt is free to start. Add your first five subscriptions in
-          minutes and see exactly where your money flies each month.
+          {dict.cta.body}
         </p>
 
         <div className="mt-8 flex items-center justify-center gap-2">
           <a
             href={APP_STORE_URL}
-            className="rounded-[11px] bg-white px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-black transition hover:bg-white/90"
+            className="inline-flex min-h-[44px] items-center rounded-[11px] bg-white px-4 text-[12px] font-semibold leading-[15px] text-black transition hover:bg-white/90"
           >
-            Download App
+            {dict.cta.primary}
           </a>
           <a
             href="#pricing"
-            className="rounded-[11px] bg-[#2b2b2b] px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-white transition hover:bg-[#3a3a3a]"
+            className="inline-flex min-h-[44px] items-center rounded-[11px] bg-[#2b2b2b] px-4 text-[12px] font-semibold leading-[15px] text-white transition hover:bg-[#3a3a3a]"
           >
-            See Pricing
+            {dict.cta.secondary}
           </a>
         </div>
       </div>

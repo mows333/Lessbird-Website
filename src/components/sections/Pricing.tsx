@@ -1,51 +1,15 @@
 "use client";
 
 import { useState } from "react";
-import Reveal from "./Reveal";
+import Reveal from "../Reveal";
+import Lines from "../ui/Lines";
+import { APP_STORE_URL } from "@/lib/site";
+import type { Dictionary } from "@/i18n/dictionaries/en";
 
-const APP_STORE_URL =
-  "https://apps.apple.com/de/app/id6756632556?l=en-GB";
-
-type Plan = {
-  id: string;
-  name: string;
-  price: string;
-  cadence: string;
-  perMonth: string;
-  angle: string;
-  badge?: string;
-};
-
-const plans: Plan[] = [
-  {
-    id: "month",
-    name: "1 Month",
-    price: "3,99 €",
-    cadence: "per month",
-    perMonth: "3,99 € / month",
-    angle: "Cancel any time — good for trying Premium out.",
-  },
-  {
-    id: "year",
-    name: "1 Year",
-    price: "29,99 €",
-    cadence: "per year",
-    perMonth: "2,50 € / month",
-    angle: "Costs 37% less per month than paying monthly.",
-    badge: "Best value",
-  },
-];
-
-const included = [
-  "Receipt scanning with AI — merchant, amount, date and VAT",
-  "Unlimited subscriptions (5 are free)",
-  "Detailed statistics & spending analytics",
-  "PDF and CSV export for Excel or your accountant",
-];
-
-export default function Pricing() {
-  const [selected, setSelected] = useState("year");
-  const active = plans.find((p) => p.id === selected) ?? plans[1];
+export default function Pricing({ dict }: { dict: Dictionary }) {
+  const { pricing } = dict;
+  const [selected, setSelected] = useState(pricing.plans[1].id);
+  const active = pricing.plans.find((p) => p.id === selected) ?? pricing.plans[1];
 
   return (
     <section
@@ -55,12 +19,10 @@ export default function Pricing() {
       <div className="mx-auto max-w-[1600px]">
         <Reveal className="max-w-3xl">
           <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-white/40">
-            Pricing
+            {pricing.eyebrow}
           </p>
           <h2 className="font-black-tight mt-5 text-balance text-4xl uppercase sm:text-5xl lg:text-6xl">
-            One Pro.
-            <br />
-            Three ways to pay.
+            <Lines text={pricing.title} />
           </h2>
         </Reveal>
 
@@ -71,10 +33,10 @@ export default function Pricing() {
 
               <div className="relative">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/45">
-                  Every plan includes
+                  {pricing.includedTitle}
                 </p>
                 <ul className="mt-7 flex flex-col gap-5">
-                  {included.map((item) => (
+                  {pricing.included.map((item) => (
                     <li key={item} className="flex items-start gap-3.5">
                       <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
                       <span className="text-[15px] leading-snug text-white/85">
@@ -84,23 +46,21 @@ export default function Pricing() {
                   ))}
                 </ul>
 
-                <p className="mt-10 border-t border-white/[0.07] pt-6 text-sm leading-relaxed text-muted">
-                  The plans differ only in how long you commit. Molt itself
-                  is free to start, and every purchase runs through the App
-                  Store.
+                <p className="mt-10 border-t border-white/[0.07] pt-6 text-[15px] leading-relaxed text-muted">
+                  {pricing.note}
                 </p>
               </div>
             </div>
           </Reveal>
 
-          <Reveal delay={120} className="lg:col-span-7">
+          <Reveal delay={90} className="lg:col-span-7">
             <div className="flex h-full flex-col rounded-[1.75rem] bg-[#08080a] p-8 ring-1 ring-white/[0.07] sm:p-10">
               <div
                 role="radiogroup"
-                aria-label="Choose a Molt Premium plan"
+                aria-label={pricing.chooseLabel}
                 className="flex flex-col gap-2.5"
               >
-                {plans.map((plan) => {
+                {pricing.plans.map((plan) => {
                   const isActive = plan.id === selected;
                   return (
                     <button
@@ -109,7 +69,7 @@ export default function Pricing() {
                       role="radio"
                       aria-checked={isActive}
                       onClick={() => setSelected(plan.id)}
-                      className={`group relative flex items-center gap-5 rounded-[1.25rem] px-6 py-5 text-left transition duration-300 ${
+                      className={`group relative flex items-center gap-4 rounded-[1.25rem] px-5 py-5 text-left transition duration-300 sm:gap-5 sm:px-6 ${
                         isActive
                           ? "bg-accent-soft ring-1 ring-accent/60"
                           : "bg-white/[0.03] ring-1 ring-white/[0.07] hover:bg-white/[0.05] hover:ring-white/[0.14]"
@@ -157,10 +117,10 @@ export default function Pricing() {
               </div>
 
               <div className="mt-auto pt-8">
-                <div className="flex items-end justify-between gap-4 border-t border-white/[0.07] pt-6">
+                <div className="flex flex-col gap-5 border-t border-white/[0.07] pt-6 sm:flex-row sm:items-end sm:justify-between">
                   <div>
                     <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/45">
-                      You pay
+                      {pricing.youPay}
                     </p>
                     <p className="font-black-tight mt-2 text-4xl sm:text-5xl">
                       {active.price}
@@ -172,9 +132,9 @@ export default function Pricing() {
 
                   <a
                     href={APP_STORE_URL}
-                    className="shrink-0 rounded-[11px] bg-white px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-black transition hover:bg-white/90"
+                    className="inline-flex min-h-[44px] shrink-0 items-center self-start rounded-[11px] bg-white px-4 text-[12px] font-semibold leading-[15px] text-black transition hover:bg-white/90 sm:self-auto"
                   >
-                    Get {active.name}
+                    {pricing.cta} {active.name}
                   </a>
                 </div>
               </div>
