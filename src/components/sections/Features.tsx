@@ -5,14 +5,14 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 
 /** Die Karten standen früher hier im Code; jetzt kommen Texte und Bildname
- *  aus dem Wörterbuch. Spalte, Akzentfarbe und Reihenfolge bleiben Gestaltung
- *  und gehören deshalb weiter hierhin. */
+ *  aus dem Wörterbuch. Nur die Spaltenbreite bleibt Gestaltung und gehört
+ *  deshalb weiter hierhin — Farbe tragen die Karten keine mehr. */
 const layout = [
-  { span: "lg:col-span-7", accent: "63, 66, 255" },
-  { span: "lg:col-span-5", accent: "236, 72, 153" },
-  { span: "lg:col-span-5", accent: "52, 224, 138" },
-  { span: "lg:col-span-7", accent: "124, 107, 255" },
-  { span: "lg:col-span-12", accent: "255, 176, 64" },
+  "lg:col-span-7",
+  "lg:col-span-5",
+  "lg:col-span-5",
+  "lg:col-span-7",
+  "lg:col-span-12",
 ];
 
 export default function Features({
@@ -29,51 +29,36 @@ export default function Features({
     >
       <div className="mx-auto max-w-[1600px]">
         <Reveal className="max-w-3xl">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-white/40">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-muted-2">
             {dict.features.eyebrow}
           </p>
-          <h2 className="font-black-tight mt-5 text-balance text-4xl uppercase sm:text-5xl lg:text-6xl">
+          <h2 className="font-black-tight mt-5 text-balance text-4xl sm:text-5xl lg:text-6xl">
             <Lines text={dict.features.title} />
           </h2>
         </Reveal>
 
         <div className="mt-16 grid gap-3 sm:mt-20 lg:grid-cols-12">
           {dict.features.cards.map((card, i) => {
-            const { span, accent } = layout[i] ?? layout[0];
+            const span = layout[i] ?? layout[0];
             const wide = span === "lg:col-span-12";
             const index = String(i + 1).padStart(2, "0");
 
             return (
               <Reveal key={card.shot} delay={i * 55} className={span}>
                 <article
-                  className={`group relative flex h-full overflow-hidden rounded-[1.75rem] bg-[#08080a] ring-1 ring-white/[0.07] transition duration-500 hover:ring-white/[0.16] ${
+                  className={`group relative flex h-full overflow-hidden rounded-[1.75rem] bg-surface ring-1 ring-surface-border transition duration-500 hover:ring-line-strong ${
                     wide ? "flex-col lg:flex-row lg:items-end" : "flex-col"
                   }`}
                 >
-                  <div
-                    className="pointer-events-none absolute inset-x-0 top-0 h-[420px] opacity-70 transition-opacity duration-700 group-hover:opacity-100"
-                    style={{
-                      background: `radial-gradient(ellipse 70% 100% at 50% 0%, rgba(${accent}, 0.22) 0%, rgba(${accent}, 0) 70%)`,
-                    }}
-                  />
-                  <div
-                    className="pointer-events-none absolute left-10 top-0 h-px w-48 opacity-60"
-                    style={{
-                      background: `linear-gradient(90deg, transparent, rgba(${accent}, 0.9), transparent)`,
-                    }}
-                  />
 
                   <div
                     className={`relative p-8 sm:p-10 ${wide ? "lg:flex-1 lg:pb-14" : ""}`}
                   >
                     <div className="flex items-center gap-3">
-                      <span
-                        className="font-black-tight text-[13px]"
-                        style={{ color: `rgb(${accent})` }}
-                      >
+                      <span className="font-black-tight text-[13px] text-foreground">
                         {index}
                       </span>
-                      <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/45">
+                      <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-muted-2">
                         {card.label}
                       </span>
                     </div>
@@ -99,7 +84,7 @@ export default function Features({
                         locale={locale}
                         name={card.shot}
                         alt={card.alt}
-                        className="rounded-t-[1.5rem] transition-transform duration-700 ease-out group-hover:-translate-y-2"
+                        className="rounded-t-[1.5rem] shadow-[0_18px_50px_-20px_rgba(0,0,0,0.35)] transition-transform duration-700 ease-out group-hover:-translate-y-2"
                       />
                     </div>
                   </div>
@@ -112,7 +97,7 @@ export default function Features({
         <div className="mt-3 grid gap-3 sm:grid-cols-3">
           {dict.features.traits.map((trait, i) => (
             <Reveal key={trait.title} delay={i * 55}>
-              <div className="h-full rounded-[1.75rem] bg-[#08080a] p-8 ring-1 ring-white/[0.07] transition duration-500 hover:ring-white/[0.14]">
+              <div className="h-full rounded-[1.75rem] bg-surface p-8 ring-1 ring-surface-border transition duration-500 hover:ring-line-strong">
                 <p className="font-black-tight text-lg">{trait.title}</p>
                 <p className="mt-2 text-[15px] leading-relaxed text-muted">
                   {trait.detail}

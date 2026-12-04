@@ -33,22 +33,24 @@
 }
 
 :root {
-  --bg: #000000;
-  --bg-elevated: #000000;
-  --surface: rgba(255, 255, 255, 0.04);
-  --surface-border: rgba(255, 255, 255, 0.09);
-  --foreground: #ffffff;
-  --muted: rgba(255, 255, 255, 0.62);
-  --muted-2: rgba(255, 255, 255, 0.4);
+  /* Hell und flach. Keine Verläufe mehr — die Fläche trägt, nicht das Licht.
+     Abgestuft wird über drei Grauwerte und eine Haarlinie, nicht über Schein. */
+  --bg: #ffffff;
+  --bg-elevated: #f4f4f5;
+  --surface: #fafafa;
+  --surface-border: rgba(0, 0, 0, 0.09);
+  --foreground: #0a0a0a;
+  --muted: rgba(10, 10, 10, 0.58);
+  --muted-2: rgba(10, 10, 10, 0.4);
+  /* Blau nur noch als flache Markierung: ausgewählter Tarif, Fokusring. */
   --accent: #3f42ff;
-  --accent-2: #7c6bff;
-  --accent-soft: rgba(63, 66, 255, 0.16);
-  --success: #34e08a;
-  /* Kartenfläche und Linien der Bento-Karten. */
-  --card: #08080a;
-  --card-2: #101014;
-  --line: rgba(255, 255, 255, 0.07);
-  --line-strong: rgba(255, 255, 255, 0.16);
+  --accent-2: #3f42ff;
+  --accent-soft: rgba(63, 66, 255, 0.08);
+  --success: #15935a;
+  --card: #fafafa;
+  --card-2: #f4f4f5;
+  --line: rgba(0, 0, 0, 0.09);
+  --line-strong: rgba(0, 0, 0, 0.18);
 }
 
 @theme inline {
@@ -110,22 +112,8 @@ body {
 
 .font-black-tight {
   font-weight: 900;
-  line-height: 1.029;
-  letter-spacing: -0.06em;
-}
-
-.bg-radial-glow {
-  background: radial-gradient(
-    ellipse 70% 65% at 50% 100%,
-    #3f42ff 0%,
-    rgba(63, 66, 255, 0.75) 22%,
-    rgba(63, 66, 255, 0.32) 48%,
-    rgba(0, 0, 0, 0) 76%
-  );
-}
-
-.bg-grain {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  line-height: 0.98;
+  letter-spacing: -0.045em;
 }
 
 /* Sichtbarer Fokusring für Tastaturbedienung. */

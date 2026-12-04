@@ -31,7 +31,6 @@ export default function LegalPage({ locale, dict, path, title, doc }: Props) {
     <>
       <main className="flex-1 bg-bg">
         <div className="relative overflow-hidden px-5 pb-10 pt-5 sm:px-8 sm:pt-7">
-          <div className="bg-radial-glow pointer-events-none absolute inset-0 opacity-60" />
 
           <div className="relative mx-auto flex max-w-3xl items-center justify-between">
             <Link
@@ -48,7 +47,7 @@ export default function LegalPage({ locale, dict, path, title, doc }: Props) {
           </div>
 
           <div className="relative mx-auto mt-6 max-w-3xl">
-            <h1 className="font-black-tight text-balance text-[2rem] uppercase sm:text-[2.75rem] md:tracking-[-0.05em]">
+            <h1 className="font-black-tight text-balance text-[2.25rem] sm:text-[3.25rem]">
               {title}
             </h1>
             <p className="mt-3 text-[13px] text-muted-2">
@@ -59,7 +58,7 @@ export default function LegalPage({ locale, dict, path, title, doc }: Props) {
 
         <div className="mx-auto max-w-3xl px-5 pb-24 sm:px-8">
           {!isAuthoritative && (
-            <p className="rounded-[1.25rem] bg-[#08080a] p-5 text-[14px] leading-relaxed text-muted ring-1 ring-white/[0.07]">
+            <p className="rounded-[1.25rem] bg-surface p-5 text-[14px] leading-relaxed text-muted ring-1 ring-surface-border">
               {dict.legal.authoritative}{" "}
               <Link
                 href={href("de", path)}
@@ -81,9 +80,9 @@ export default function LegalPage({ locale, dict, path, title, doc }: Props) {
               Unterschied zwischen lesbar und unlesbar. */}
           <nav
             aria-label={dict.legal.contents}
-            className="mt-10 rounded-[1.25rem] bg-[#08080a] p-6 ring-1 ring-white/[0.07]"
+            className="mt-10 rounded-[1.25rem] bg-surface p-6 ring-1 ring-surface-border"
           >
-            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/45">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-muted-2">
               {dict.legal.contents}
             </p>
             <ol className="mt-3 flex flex-col">
@@ -113,7 +112,7 @@ export default function LegalPage({ locale, dict, path, title, doc }: Props) {
             ))}
           </div>
 
-          <nav className="mt-16 flex flex-wrap gap-x-6 gap-y-1 border-t border-white/10 pt-6">
+          <nav className="mt-16 flex flex-wrap gap-x-6 gap-y-1 border-t border-line pt-6">
             {crossLinks
               .filter((l) => l.path !== path)
               .map((l) => (

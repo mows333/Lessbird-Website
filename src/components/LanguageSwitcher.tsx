@@ -70,7 +70,7 @@ export default function LanguageSwitcher({ locale, path, label }: Props) {
       {open && (
         <div
           role="menu"
-          className="absolute right-0 top-full z-50 mt-2 min-w-[11rem] overflow-hidden rounded-2xl bg-card-2 p-1.5 ring-1 ring-line-strong shadow-2xl shadow-black/60"
+          className="absolute right-0 top-full z-50 mt-2 min-w-[11rem] overflow-hidden rounded-2xl bg-bg p-1.5 ring-1 ring-surface-border shadow-xl shadow-black/10"
         >
           {locales.map((l) => (
             <Link
@@ -82,8 +82,8 @@ export default function LanguageSwitcher({ locale, path, label }: Props) {
               aria-current={l === locale ? "true" : undefined}
               className={`flex items-center justify-between gap-4 rounded-xl px-3 py-2.5 text-[15px] transition ${
                 l === locale
-                  ? "bg-white/[0.07] font-semibold text-foreground"
-                  : "text-muted hover:bg-white/[0.05] hover:text-foreground"
+                  ? "bg-bg-elevated font-semibold text-foreground"
+                  : "text-muted hover:bg-bg-elevated hover:text-foreground"
               }`}
             >
               {names[l]}

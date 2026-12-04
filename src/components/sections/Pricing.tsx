@@ -18,35 +18,34 @@ export default function Pricing({ dict }: { dict: Dictionary }) {
     >
       <div className="mx-auto max-w-[1600px]">
         <Reveal className="max-w-3xl">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-white/40">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-muted-2">
             {pricing.eyebrow}
           </p>
-          <h2 className="font-black-tight mt-5 text-balance text-4xl uppercase sm:text-5xl lg:text-6xl">
+          <h2 className="font-black-tight mt-5 text-balance text-4xl sm:text-5xl lg:text-6xl">
             <Lines text={pricing.title} />
           </h2>
         </Reveal>
 
         <div className="mt-16 grid gap-3 sm:mt-20 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
-            <div className="relative h-full overflow-hidden rounded-[1.75rem] bg-[#08080a] p-8 ring-1 ring-white/[0.07] sm:p-10">
-              <div className="bg-radial-glow pointer-events-none absolute inset-x-0 -bottom-40 h-80 opacity-40" />
+            <div className="relative h-full overflow-hidden rounded-[1.75rem] bg-surface p-8 ring-1 ring-surface-border sm:p-10">
 
               <div className="relative">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/45">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-muted-2">
                   {pricing.includedTitle}
                 </p>
                 <ul className="mt-7 flex flex-col gap-5">
                   {pricing.included.map((item) => (
                     <li key={item} className="flex items-start gap-3.5">
                       <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                      <span className="text-[15px] leading-snug text-white/85">
+                      <span className="text-[15px] leading-snug text-foreground">
                         {item}
                       </span>
                     </li>
                   ))}
                 </ul>
 
-                <p className="mt-10 border-t border-white/[0.07] pt-6 text-[15px] leading-relaxed text-muted">
+                <p className="mt-10 border-t border-line pt-6 text-[15px] leading-relaxed text-muted">
                   {pricing.note}
                 </p>
               </div>
@@ -54,7 +53,7 @@ export default function Pricing({ dict }: { dict: Dictionary }) {
           </Reveal>
 
           <Reveal delay={90} className="lg:col-span-7">
-            <div className="flex h-full flex-col rounded-[1.75rem] bg-[#08080a] p-8 ring-1 ring-white/[0.07] sm:p-10">
+            <div className="flex h-full flex-col rounded-[1.75rem] bg-surface p-8 ring-1 ring-surface-border sm:p-10">
               <div
                 role="radiogroup"
                 aria-label={pricing.chooseLabel}
@@ -71,15 +70,15 @@ export default function Pricing({ dict }: { dict: Dictionary }) {
                       onClick={() => setSelected(plan.id)}
                       className={`group relative flex items-center gap-4 rounded-[1.25rem] px-5 py-5 text-left transition duration-300 sm:gap-5 sm:px-6 ${
                         isActive
-                          ? "bg-accent-soft ring-1 ring-accent/60"
-                          : "bg-white/[0.03] ring-1 ring-white/[0.07] hover:bg-white/[0.05] hover:ring-white/[0.14]"
+                          ? "bg-accent-soft ring-1 ring-accent"
+                          : "bg-bg ring-1 ring-surface-border hover:ring-line-strong"
                       }`}
                     >
                       <span
                         className={`mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full transition ${
                           isActive
                             ? "bg-accent"
-                            : "ring-1 ring-white/25 group-hover:ring-white/40"
+                            : "ring-1 ring-line-strong group-hover:ring-foreground"
                         }`}
                       >
                         {isActive && (
@@ -93,7 +92,7 @@ export default function Pricing({ dict }: { dict: Dictionary }) {
                             {plan.name}
                           </span>
                           {plan.badge && (
-                            <span className="rounded-full bg-white px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-black">
+                            <span className="rounded-full bg-foreground px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">
                               {plan.badge}
                             </span>
                           )}
@@ -107,7 +106,7 @@ export default function Pricing({ dict }: { dict: Dictionary }) {
                         <span className="font-black-tight block text-[22px]">
                           {plan.price}
                         </span>
-                        <span className="mt-0.5 block text-[11px] text-white/40">
+                        <span className="mt-0.5 block text-[11px] text-muted-2">
                           {plan.cadence}
                         </span>
                       </span>
@@ -117,9 +116,9 @@ export default function Pricing({ dict }: { dict: Dictionary }) {
               </div>
 
               <div className="mt-auto pt-8">
-                <div className="flex flex-col gap-5 border-t border-white/[0.07] pt-6 sm:flex-row sm:items-end sm:justify-between">
+                <div className="flex flex-col gap-5 border-t border-line pt-6 sm:flex-row sm:items-end sm:justify-between">
                   <div>
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/45">
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-muted-2">
                       {pricing.youPay}
                     </p>
                     <p className="font-black-tight mt-2 text-4xl sm:text-5xl">
@@ -132,7 +131,7 @@ export default function Pricing({ dict }: { dict: Dictionary }) {
 
                   <a
                     href={APP_STORE_URL}
-                    className="shrink-0 self-start rounded-[11px] bg-white px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-black transition hover:bg-white/90 sm:self-auto"
+                    className="shrink-0 self-start rounded-[11px] bg-foreground px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-white transition hover:bg-[#262626] sm:self-auto"
                   >
                     {pricing.cta} {active.name}
                   </a>
