@@ -17,18 +17,12 @@ export default function FinalCTA({ dict }: { dict: Dictionary }) {
             {dict.cta.body}
           </p>
 
-          <div className="flex shrink-0 items-center gap-2">
+          <div className="shrink-0">
             <a
               href={APP_STORE_URL}
               className="rounded-[11px] bg-foreground px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-white transition hover:bg-[#262626]"
             >
               {dict.cta.primary}
-            </a>
-            <a
-              href="#pricing"
-              className="rounded-[11px] bg-[#ededed] px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-foreground transition hover:bg-[#e2e2e2]"
-            >
-              {dict.cta.secondary}
             </a>
           </div>
         </div>

@@ -1,178 +1,214 @@
 import type { Dictionary } from "./en";
 
-/** Duzen — wie in der italienischen Fassung der App.
- *  Schlagzeilen aus Tools/SCREENSHOT_TEXTE.md im App-Repo. */
+/** Si dà del tu, come nell'app. I testi in `alerts` sono le notifiche
+ *  vere e proprie di Lessbird/NotificationManager.swift. */
 const it: Dictionary = {
   locale: "it",
   localeName: "Italiano",
 
   nav: {
     features: "Funzioni",
-    pricing: "Prezzi",
+    security: "Privacy",
     support: "Aiuto",
     download: "Scarica",
     language: "Lingua",
   },
 
   hero: {
+    eyebrow: "Abbonamenti · Rate · Contratti",
     headline: "Tutto quello\nche ti costa.",
-    body: "Abbonamenti, rate e contratti in un unico posto.",
-    primary: "Scarica l’app",
-    secondary: "Vedi le funzioni",
-    meta: ["Abbonamenti · Rate · Scontrini", "iPhone · inizi gratis", "Scorri"],
+    body: "Molt raccoglie tutto ciò che esce ogni mese — e te lo dice prima che costi.",
+    primary: "Scarica gratis",
+    secondary: "Cosa fa Molt",
+    meta: ["Senza accesso alla banca", "Solo per iPhone", "Scorri"],
   },
 
-  showcase: {
-    eyebrow: "L’app",
-    title: "Tutto in\nun posto.",
+  alerts: {
+    eyebrow: "Il punto",
+    title: "I soldi se ne vanno\nraramente di proposito.",
+    body: "Se ne vanno perché una prova gratuita scade, perché un preavviso passa, o perché una rata continua quando è già saldata. Molt te lo dice prima — con queste parole esatte.",
+    items: [
+      {
+        when: "Un giorno prima",
+        title: "La prova finisce: Notion",
+        body: "Domani verranno addebitati 9,99 €. Disdici ora se non vuoi pagare.",
+      },
+      {
+        when: "Una settimana prima",
+        title: "Preavviso: palestra",
+        body: "Il preavviso scade tra una settimana (3 mesi).",
+      },
+      {
+        when: "La sera prima",
+        title: "Domani: 3 addebiti",
+        body: "47,80 € — Spotify, assicurazione casa e altri.",
+      },
+      {
+        when: "Quando è finita",
+        title: "Saldato: iPhone 15",
+        body: "L'ultima rata è passata — 41,60 € al mese tornano liberi.",
+      },
+    ],
+  },
+
+  features: {
+    eyebrow: "Funzioni",
+    title: "Quattro cose che\nMolt fa bene.",
+    cards: [
+      {
+        label: "Contratti",
+        title: "Tutto quello che esce ogni mese.",
+        blurb:
+          "Abbonamenti, assicurazioni, rate, affitto. Molt riporta ogni ritmo al mese — l'abbonamento annuale come il settimanale.",
+        shot: "subscriptions",
+        alt: "L'elenco dei contratti in Molt",
+      },
+      {
+        label: "Scontrini",
+        title: "Fotografa invece di digitare.",
+        blurb:
+          "Negozio, importo, data, IVA e categoria vengono letti direttamente dallo scontrino. A te resta solo un'occhiata.",
+        shot: "expenses",
+        alt: "Le spese in Molt",
+      },
+      {
+        label: "Cronologia",
+        title: "Il mese prossimo è già lì.",
+        blurb:
+          "Molt calcola in anticipo ogni addebito. Vedi cosa arriva prima che arrivi — e cosa è uscito davvero l'anno scorso.",
+        shot: "history",
+        alt: "La cronologia in Molt",
+      },
+      {
+        label: "Analisi",
+        title: "Dove finiscono davvero.",
+        blurb:
+          "Per categoria, per mese, per fornitore. Gli aumenti contano dal giorno in cui sono arrivati: la primavera scorsa mantiene i prezzi della primavera scorsa.",
+        shot: "analytics",
+        alt: "L'analisi in Molt",
+      },
+    ],
+  },
+
+  details: {
+    eyebrow: "Inoltre",
+    title: "I dettagli che\nfanno la differenza.",
+    items: [
+      {
+        title: "Abbonamenti condivisi",
+        detail: "Netflix in quattro? Molt conta solo la tua parte.",
+      },
+      {
+        title: "Pagamento a rate",
+        detail: "Inserisci il numero di rate — Molt sa quando finisce.",
+      },
+      {
+        title: "Sette widget",
+        detail: "Sulla schermata home e su quella di blocco.",
+      },
+      {
+        title: "Un budget per categoria",
+        detail: "Metti un limite. Molt avvisa prima che si stringa.",
+      },
+      {
+        title: "Spazi",
+        detail: "Privato e lavoro separati, si cambia con un tocco.",
+      },
+      {
+        title: "Esportazione",
+        detail: "PDF, CSV e calendario — per Excel, il commercialista o la tua agenda.",
+      },
+      {
+        title: "Blocco con Face ID",
+        detail: "Anche con il telefono in mano, i tuoi numeri restano tuoi.",
+      },
+      {
+        title: "Loghi automatici",
+        detail: "Molt riconosce il servizio mentre scrivi e aggiunge il logo.",
+      },
+      {
+        title: "Quattro lingue",
+        detail: "Tedesco, inglese, francese e italiano.",
+      },
+    ],
+  },
+
+  trust: {
+    eyebrow: "Privacy",
+    title: "Senza accesso\nal tuo conto.",
+    body: "Quasi tutte le app di finanza chiedono prima le credenziali bancarie. Molt non le chiede mai, perché non le serve. Inserisci quello che vuoi — e nient'altro.",
+    points: [
+      {
+        title: "Nessun accesso bancario",
+        detail: "Nessun numero di conto, nessun PIN, nessun codice. Mai.",
+      },
+      {
+        title: "Server a Francoforte",
+        detail: "I tuoi dati restano in Germania, non negli Stati Uniti.",
+      },
+      {
+        title: "Accesso con Apple",
+        detail: "Se vuoi, senza dare il tuo indirizzo e-mail.",
+      },
+      {
+        title: "Scontrini nel tuo iCloud",
+        detail: "Le foto degli scontrini restano nel tuo spazio, non nel nostro.",
+      },
+    ],
   },
 
   numbers: {
     eyebrow: "In breve",
     rows: [
       { label: "Lingue", value: "4" },
-      { label: "Contratti gratis", value: "5" },
-      { label: "Premium all’anno", value: "29,99 €" },
-      { label: "Accesso bancario", value: "Nessuno" },
-    ],
-  },
-
-  features: {
-    eyebrow: "Funzioni",
-    title: "Fatto per la giungla\ndegli abbonamenti.",
-    cards: [
-      {
-        label: "Contratti",
-        title: "Disdici prima che costi.",
-        blurb: "Molt conosce ogni scadenza e ti avvisa in tempo.",
-        shot: "subscriptions",
-        alt: "L’elenco dei contratti in Molt",
-      },
-      {
-        label: "Spese",
-        title: "Fotografa, non digitare.",
-        blurb: "Scansiona lo scontrino: importo, negozio, categoria.",
-        shot: "expenses",
-        alt: "La schermata delle spese in Molt",
-      },
-      {
-        label: "Cronologia",
-        title: "Cosa è stato, cosa arriva.",
-        blurb: "Ogni addebito mese per mese — anche quelli futuri.",
-        shot: "history",
-        alt: "La cronologia in Molt",
-      },
-      {
-        label: "Analisi",
-        title: "Dove finiscono i soldi.",
-        blurb: "Categorie, tendenze e le voci più care a colpo d’occhio.",
-        shot: "analytics",
-        alt: "La schermata di analisi in Molt",
-      },
-      {
-        label: "Budget",
-        title: "Il tuo limite, la tua regola.",
-        blurb: "Un budget per categoria. Molt avvisa prima che si stringa.",
-        shot: "budget",
-        alt: "I budget per categoria in Molt",
-      },
-    ],
-    traits: [
-      {
-        title: "Nessun collegamento bancario",
-        detail: "Ogni voce resta manuale e resta tua.",
-      },
-      {
-        title: "I loghi si completano da soli",
-        detail: "I servizi vengono riconosciuti mentre scrivi.",
-      },
-      {
-        title: "Sincronizzato ovunque",
-        detail: "Accesso con Apple, su tutti i dispositivi.",
-      },
-    ],
-  },
-
-  pricing: {
-    eyebrow: "Prezzi",
-    title: "Si parte gratis.\nUn solo upgrade.",
-    includedTitle: "In ogni piano",
-    included: [
-      "Scansione degli scontrini con IA — negozio, importo, data e IVA",
-      "Abbonamenti illimitati (cinque sono gratuiti)",
-      "Statistiche dettagliate e analisi delle spese",
-      "Esportazione PDF e CSV per un foglio di calcolo o il commercialista",
-    ],
-    note: "I piani differiscono solo per la durata. Molt si usa gratis all’inizio e ogni acquisto passa dall’App Store.",
-    chooseLabel: "Scegli un piano Molt Premium",
-    youPay: "Paghi",
-    cta: "Scegli:",
-    plans: [
-      {
-        id: "month",
-        name: "1 mese",
-        price: "3,99 €",
-        cadence: "al mese",
-        perMonth: "3,99 € / mese",
-        angle: "Disdici quando vuoi — utile per provare Premium.",
-        badge: null,
-      },
-      {
-        id: "year",
-        name: "1 anno",
-        price: "29,99 €",
-        cadence: "all’anno",
-        perMonth: "2,50 € / mese",
-        angle: "Al mese costa il 37 % in meno del pagamento mensile.",
-        badge: "Prezzo migliore",
-      },
+      { label: "Widget", value: "7" },
+      { label: "Formati di esportazione", value: "3" },
+      { label: "Accesso bancario", value: "nessuno" },
     ],
   },
 
   cta: {
-    title: "Non perdere più il filo\ndegli abbonamenti.",
-    body: "Molt si parte gratis. Inserisci i tuoi primi cinque abbonamenti in pochi minuti e vedi esattamente quanto costa il mese prossimo.",
-    primary: "Scarica l’app",
-    secondary: "Vedi i prezzi",
+    title: "Sapere quanto\ncosta il mese.",
+    body: "Molt parte gratis. Inserisci i primi contratti in pochi minuti e guarda cosa esce davvero ogni mese.",
+    primary: "Scarica gratis",
   },
 
   footer: {
-    tagline: "Il tuo compagno nella giungla degli abbonamenti.",
+    tagline: "La tua guida nella giungla degli abbonamenti.",
     product: "Prodotto",
     legalCol: "Note legali",
     supportCol: "Aiuto",
     imprint: "Note legali",
     privacy: "Privacy",
-    terms: "Condizioni d’uso",
+    terms: "Condizioni d'uso",
     support: "Centro assistenza",
-    cookieSettings: "Impostazioni cookie",
+    cookieSettings: "Preferenze cookie",
     rights: "Molt — un prodotto Dotiy. Tutti i diritti riservati.",
     location: "Dotiy · Düsseldorf, Germania",
   },
 
   legal: {
-    updated: "Ultimo aggiornamento",
+    updated: "Aggiornato",
     contents: "Indice",
     back: "Molt",
     authoritative:
-      "Questa traduzione è fornita per comodità. Fa fede soltanto la versione tedesca.",
+      "Questa traduzione è fornita per comodità. Fa fede la versione tedesca.",
     authoritativeLink: "Leggi la versione tedesca",
     imprintTitle: "Note legali",
     privacyTitle: "Privacy",
-    termsTitle: "Condizioni d’uso",
+    termsTitle: "Condizioni d'uso",
     supportTitle: "Assistenza",
   },
 
   meta: {
     home: {
-      title: "Molt — Tutto quello che ti costa",
+      title: "Molt — Tutto quello che ti costa.",
       description:
-        "Molt raccoglie ogni abbonamento, ogni rata e ogni contratto in un unico posto. Scansiona uno scontrino, fissa un budget per categoria e vedi quanto costa il mese prossimo — su iPhone.",
+        "Molt ti avvisa prima che una prova gratuita diventi a pagamento, prima che scada un preavviso e prima degli addebiti di domani. Abbonamenti, rate e scontrini in un unico posto — senza mai toccare il tuo conto bancario.",
     },
     imprint: {
       title: "Note legali — Molt",
-      description:
-        "Identificazione del fornitore ai sensi del § 5 TMG per l’app Molt.",
+      description: "Informazioni sul fornitore dell'app Molt.",
     },
     privacy: {
       title: "Privacy — Molt",
@@ -180,9 +216,9 @@ const it: Dictionary = {
         "Quali dati tratta Molt, dove vengono conservati e a quali servizi vengono trasmessi.",
     },
     terms: {
-      title: "Condizioni d’uso — Molt",
+      title: "Condizioni d'uso — Molt",
       description:
-        "Condizioni generali per l’uso dell’app Molt e di Molt Premium.",
+        "Condizioni generali per l'uso dell'app Molt e di Molt Premium.",
     },
     support: {
       title: "Assistenza — Molt",

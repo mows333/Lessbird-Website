@@ -34,10 +34,10 @@ export default function Header({
               {dict.nav.features}
             </a>
             <a
-              href="#pricing"
+              href="#trust"
               className="text-[13px] text-muted transition hover:text-foreground"
             >
-              {dict.nav.pricing}
+              {dict.nav.security}
             </a>
             <Link
               href={href(locale, "/support")}

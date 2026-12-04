@@ -3,8 +3,9 @@
  * die anderen drei Sprachen müssen ihn erfüllen. Fehlt ein Schlüssel,
  * meldet TypeScript das beim Bauen.
  *
- * Die Schlagzeilen stammen aus Tools/SCREENSHOT_TEXTE.md im App-Repo —
- * Website und App Store sprechen damit dieselbe Sprache.
+ * Die Mitteilungstexte in `alerts` sind keine Werbung, sondern die echten
+ * Meldungen aus Lessbird/NotificationManager.swift. Wenn sich dort etwas
+ * ändert, muss es hier mitgehen.
  */
 const en = {
   locale: "en",
@@ -12,130 +13,173 @@ const en = {
 
   nav: {
     features: "Features",
-    pricing: "Pricing",
+    security: "Privacy",
     support: "Support",
     download: "Download",
     language: "Language",
   },
 
   hero: {
+    eyebrow: "Subscriptions · Instalments · Contracts",
     headline: "Every bill.\nOne number.",
-    body: "Subscriptions, instalments and contracts in one place.",
-    primary: "Download App",
-    secondary: "See Features",
-    meta: ["Subscriptions · Instalments · Receipts", "iPhone · free to start", "Scroll"],
+    body: "Molt collects everything that leaves your account each month — and speaks up before it costs you.",
+    primary: "Download free",
+    secondary: "What Molt does",
+    meta: ["No bank connection", "iPhone only", "Scroll"],
   },
 
-  showcase: {
-    eyebrow: "The app",
-    title: "Everything in\none place.",
+  alerts: {
+    eyebrow: "The point",
+    title: "Money rarely leaves\non purpose.",
+    body: "It leaves because a free trial runs out, a notice period slips past, or an instalment keeps going after it is paid off. Molt tells you first — in exactly these words.",
+    items: [
+      {
+        when: "One day before",
+        title: "Trial ending: Notion",
+        body: "9.99 € is due tomorrow. Cancel now if you don't want to pay.",
+      },
+      {
+        when: "One week before",
+        title: "Notice period: Gym",
+        body: "The notice period ends in one week (3 months).",
+      },
+      {
+        when: "The evening before",
+        title: "Tomorrow: 3 payments",
+        body: "47.80 € — Spotify, home insurance and more.",
+      },
+      {
+        when: "When it's over",
+        title: "Paid off: iPhone 15",
+        body: "The last instalment is through — 41.60 € a month is yours again.",
+      },
+    ],
+  },
+
+  features: {
+    eyebrow: "Features",
+    title: "Four things\nMolt does well.",
+    cards: [
+      {
+        label: "Contracts",
+        title: "Everything that goes out each month.",
+        blurb:
+          "Subscriptions, insurance, instalments, rent. Molt converts every rhythm to a monthly figure — the yearly plan as readily as the weekly paper.",
+        shot: "subscriptions",
+        alt: "The contract list in Molt",
+      },
+      {
+        label: "Receipts",
+        title: "Photograph it instead of typing it.",
+        blurb:
+          "Merchant, amount, date, VAT and category are read straight off the receipt. All that's left for you is a glance.",
+        shot: "expenses",
+        alt: "The expense overview in Molt",
+      },
+      {
+        label: "History",
+        title: "Next month is already there.",
+        blurb:
+          "Molt works out every payment in advance. You see what's coming before it comes — and what really went out last year.",
+        shot: "history",
+        alt: "The history in Molt",
+      },
+      {
+        label: "Analytics",
+        title: "Where it actually goes.",
+        blurb:
+          "By category, by month, by provider. Price rises are counted from the day they happened, so last spring still shows last spring's prices.",
+        shot: "analytics",
+        alt: "The analytics in Molt",
+      },
+    ],
+  },
+
+  details: {
+    eyebrow: "And then",
+    title: "The small things\nthat make the difference.",
+    items: [
+      {
+        title: "Shared subscriptions",
+        detail: "Netflix split four ways? Molt only counts your share.",
+      },
+      {
+        title: "Instalments",
+        detail: "Enter the number of payments — Molt knows when it ends.",
+      },
+      {
+        title: "Seven widgets",
+        detail: "On the home screen and on the lock screen.",
+      },
+      {
+        title: "A budget per category",
+        detail: "Set a limit. Molt speaks up before it gets tight.",
+      },
+      {
+        title: "Spaces",
+        detail: "Private and business kept apart, switched with one tap.",
+      },
+      {
+        title: "Export",
+        detail: "PDF, CSV and calendar — for Excel, your accountant or your own diary.",
+      },
+      {
+        title: "Lock it with Face ID",
+        detail: "Whoever holds your phone still doesn't see your numbers.",
+      },
+      {
+        title: "Logos fill themselves in",
+        detail: "Molt recognises the service as you type and fetches the logo.",
+      },
+      {
+        title: "Four languages",
+        detail: "German, English, French and Italian.",
+      },
+    ],
+  },
+
+  trust: {
+    eyebrow: "Privacy",
+    title: "No access\nto your account.",
+    body: "Most money apps want your banking credentials first. Molt never asks, because it doesn't need them. You enter what you want to enter — and nothing else.",
+    points: [
+      {
+        title: "No bank connection",
+        detail: "No account number, no PIN, no one-time codes. Ever.",
+      },
+      {
+        title: "Servers in Frankfurt",
+        detail: "Your data sits in Germany, not in the United States.",
+      },
+      {
+        title: "Sign in with Apple",
+        detail: "Without handing over your email address, if you prefer.",
+      },
+      {
+        title: "Receipts stay in your iCloud",
+        detail: "The photos of your receipts live in your own storage, not ours.",
+      },
+    ],
   },
 
   numbers: {
     eyebrow: "In short",
     rows: [
       { label: "Languages", value: "4" },
-      { label: "Contracts for free", value: "5" },
-      { label: "Premium per year", value: "29,99 €" },
-      { label: "Bank access", value: "None" },
-    ],
-  },
-
-  features: {
-    eyebrow: "Features",
-    title: "Built for the\nsubscription jungle.",
-    cards: [
-      {
-        label: "Contracts",
-        title: "Cancel before it costs you.",
-        blurb: "Molt knows every notice period and reminds you in time.",
-        shot: "subscriptions",
-        alt: "The contracts list in Molt",
-      },
-      {
-        label: "Expenses",
-        title: "Snap it, don’t type it.",
-        blurb: "Scan a receipt — amount, merchant and category filled in.",
-        shot: "expenses",
-        alt: "The expenses screen in Molt",
-      },
-      {
-        label: "History",
-        title: "What was, what’s coming.",
-        blurb: "Every payment month by month — tomorrow’s included.",
-        shot: "history",
-        alt: "The history screen in Molt",
-      },
-      {
-        label: "Analytics",
-        title: "See where your money goes.",
-        blurb: "Categories, trends and your priciest habits at a glance.",
-        shot: "analytics",
-        alt: "The analytics screen in Molt",
-      },
-      {
-        label: "Budgets",
-        title: "Your limit, your rules.",
-        blurb: "A budget per category. Molt warns you before it gets tight.",
-        shot: "budget",
-        alt: "Category budgets in Molt",
-      },
-    ],
-    traits: [
-      { title: "No bank connection", detail: "Every entry stays manual and yours." },
-      {
-        title: "Logos fill themselves in",
-        detail: "Services are recognised as you type.",
-      },
-      { title: "Synced everywhere", detail: "Sign in with Apple, on all devices." },
-    ],
-  },
-
-  pricing: {
-    eyebrow: "Pricing",
-    title: "Free to start.\nOne upgrade.",
-    includedTitle: "Every plan includes",
-    included: [
-      "Receipt scanning with AI — merchant, amount, date and VAT",
-      "Unlimited subscriptions (5 are free)",
-      "Detailed statistics & spending analytics",
-      "PDF and CSV export for Excel or your accountant",
-    ],
-    note: "The plans differ only in how long you commit. Molt itself is free to start, and every purchase runs through the App Store.",
-    chooseLabel: "Choose a Molt Premium plan",
-    youPay: "You pay",
-    cta: "Get",
-    plans: [
-      {
-        id: "month",
-        name: "1 Month",
-        price: "3,99 €",
-        cadence: "per month",
-        perMonth: "3,99 € / month",
-        angle: "Cancel any time — good for trying Premium out.",
-        badge: null as string | null,
-      },
-      {
-        id: "year",
-        name: "1 Year",
-        price: "29,99 €",
-        cadence: "per year",
-        perMonth: "2,50 € / month",
-        angle: "Costs 37% less per month than paying monthly.",
-        badge: "Best value" as string | null,
-      },
+      { label: "Widgets", value: "7" },
+      { label: "Export formats", value: "3" },
+      { label: "Bank access", value: "none" },
     ],
   },
 
   cta: {
-    title: "Stop losing track\nof your subscriptions.",
-    body: "Molt is free to start. Add your first five subscriptions in minutes and see exactly what next month costs.",
-    primary: "Download App",
-    secondary: "See Pricing",
+    title: "Know what the month\ncosts you.",
+    body: "Molt starts free. Enter your first contracts in a few minutes and see what really goes out every month.",
+    primary: "Download free",
   },
 
   footer: {
-    tagline: "Your intelligent companion in the subscription jungle.",
+    tagline: "Your companion in the subscription jungle.",
     product: "Product",
     legalCol: "Legal",
     supportCol: "Support",
@@ -165,7 +209,7 @@ const en = {
     home: {
       title: "Molt — Every bill. One number.",
       description:
-        "Molt keeps every subscription, instalment and contract in one place. Scan a receipt, set a budget per category, and see what next month costs — on iPhone.",
+        "Molt warns you before a free trial charges you, before a notice period runs out and before tomorrow's payments land. Subscriptions, instalments and receipts in one place — without ever touching your bank account.",
     },
     imprint: {
       title: "Imprint — Molt",

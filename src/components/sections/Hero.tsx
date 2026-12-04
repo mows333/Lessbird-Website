@@ -21,7 +21,7 @@ export default function Hero({
     <section className="relative overflow-hidden border-b border-line">
       <div className="mx-auto max-w-[1100px] px-5 pt-16 text-center sm:px-10 sm:pt-28">
         <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-muted-2">
-          {dict.showcase.eyebrow}
+          {dict.hero.eyebrow}
         </p>
 
         <h1 className="font-black-tight mx-auto mt-7 max-w-[12ch] text-balance text-[3.25rem] sm:mt-9 sm:text-[6rem] lg:text-[8rem]">

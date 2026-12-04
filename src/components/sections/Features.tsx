@@ -68,18 +68,6 @@ export default function Features({
         ))}
       </div>
 
-      <div className="mx-auto max-w-[1400px] border-t border-line px-5 py-16 sm:px-10 sm:py-20">
-        <dl className="grid gap-10 sm:grid-cols-3 sm:gap-8">
-          {dict.features.traits.map((trait) => (
-            <div key={trait.title}>
-              <dt className="font-black-tight text-[1.1rem]">{trait.title}</dt>
-              <dd className="mt-2 text-[15px] leading-relaxed text-muted">
-                {trait.detail}
-              </dd>
-            </div>
-          ))}
-        </dl>
-      </div>
     </section>
   );
 }

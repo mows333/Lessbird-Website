@@ -26,7 +26,6 @@ export default function Footer({ locale, dict, path }: Props) {
       title: dict.footer.product,
       links: [
         { label: dict.nav.features, href: `${home}#features` },
-        { label: dict.nav.pricing, href: `${home}#pricing` },
         { label: dict.nav.download, href: APP_STORE_URL },
       ],
     },
