@@ -19,7 +19,22 @@ const de: Dictionary = {
     body: "Abos, Raten und Rechnungen an einem Ort.",
     primary: "App laden",
     secondary: "Funktionen ansehen",
-    imageAlt: "Eine Hand hält ein iPhone mit der App Molt",
+    meta: ["Abos · Raten · Belege", "iPhone · kostenlos starten", "Scrollen"],
+  },
+
+  showcase: {
+    eyebrow: "Die App",
+    title: "Alles an\neinem Ort.",
+  },
+
+  numbers: {
+    eyebrow: "Kurz gefasst",
+    rows: [
+      { label: "Sprachen", value: "4" },
+      { label: "Verträge gratis", value: "5" },
+      { label: "Premium im Jahr", value: "29,99 €" },
+      { label: "Bankzugang", value: "keiner" },
+    ],
   },
 
   features: {

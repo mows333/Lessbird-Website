@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Footer from "./Footer";
-import LanguageSwitcher from "./LanguageSwitcher";
+import Header from "./Header";
 import { href, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import type { LegalDoc } from "@/content/legal/types";
@@ -29,31 +29,16 @@ export default function LegalPage({ locale, dict, path, title, doc }: Props) {
 
   return (
     <>
-      <main className="flex-1 bg-bg">
-        <div className="relative overflow-hidden px-5 pb-10 pt-5 sm:px-8 sm:pt-7">
+      <Header locale={locale} dict={dict} path={path} />
 
-          <div className="relative mx-auto flex max-w-3xl items-center justify-between">
-            <Link
-              href={href(locale, "/")}
-              className="text-[13px] font-semibold text-muted transition hover:text-foreground"
-            >
-              ← {dict.legal.back}
-            </Link>
-            <LanguageSwitcher
-              locale={locale}
-              path={path}
-              label={dict.nav.language}
-            />
-          </div>
-
-          <div className="relative mx-auto mt-6 max-w-3xl">
-            <h1 className="font-black-tight text-balance text-[2.25rem] sm:text-[3.25rem]">
-              {title}
-            </h1>
-            <p className="mt-3 text-[13px] text-muted-2">
-              {dict.legal.updated}: {doc.updated}
-            </p>
-          </div>
+      <main className="flex-1">
+        <div className="mx-auto max-w-3xl px-5 pb-10 pt-14 sm:px-8 sm:pt-20">
+          <h1 className="font-black-tight text-balance text-[2.25rem] sm:text-[3.25rem]">
+            {title}
+          </h1>
+          <p className="mt-4 text-[13px] text-muted-2">
+            {dict.legal.updated}: {doc.updated}
+          </p>
         </div>
 
         <div className="mx-auto max-w-3xl px-5 pb-24 sm:px-8">

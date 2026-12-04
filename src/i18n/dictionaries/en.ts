@@ -23,7 +23,22 @@ const en = {
     body: "Subscriptions, instalments and contracts in one place.",
     primary: "Download App",
     secondary: "See Features",
-    imageAlt: "A hand holding an iPhone running Molt",
+    meta: ["Subscriptions · Instalments · Receipts", "iPhone · free to start", "Scroll"],
+  },
+
+  showcase: {
+    eyebrow: "The app",
+    title: "Everything in\none place.",
+  },
+
+  numbers: {
+    eyebrow: "In short",
+    rows: [
+      { label: "Languages", value: "4" },
+      { label: "Contracts for free", value: "5" },
+      { label: "Premium per year", value: "29,99 €" },
+      { label: "Bank access", value: "None" },
+    ],
   },
 
   features: {

@@ -19,7 +19,22 @@ const fr: Dictionary = {
     body: "Abonnements, mensualités et contrats au même endroit.",
     primary: "Télécharger",
     secondary: "Voir les fonctions",
-    imageAlt: "Une main tient un iPhone affichant l’application Molt",
+    meta: ["Abonnements · Mensualités · Reçus", "iPhone · gratuit au départ", "Faites défiler"],
+  },
+
+  showcase: {
+    eyebrow: "L’app",
+    title: "Tout au\nmême endroit.",
+  },
+
+  numbers: {
+    eyebrow: "En bref",
+    rows: [
+      { label: "Langues", value: "4" },
+      { label: "Contrats gratuits", value: "5" },
+      { label: "Premium par an", value: "29,99 €" },
+      { label: "Accès bancaire", value: "Aucun" },
+    ],
   },
 
   features: {

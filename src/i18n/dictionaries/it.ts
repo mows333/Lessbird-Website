@@ -19,7 +19,22 @@ const it: Dictionary = {
     body: "Abbonamenti, rate e contratti in un unico posto.",
     primary: "Scarica l’app",
     secondary: "Vedi le funzioni",
-    imageAlt: "Una mano tiene un iPhone con l’app Molt",
+    meta: ["Abbonamenti · Rate · Scontrini", "iPhone · inizi gratis", "Scorri"],
+  },
+
+  showcase: {
+    eyebrow: "L’app",
+    title: "Tutto in\nun posto.",
+  },
+
+  numbers: {
+    eyebrow: "In breve",
+    rows: [
+      { label: "Lingue", value: "4" },
+      { label: "Contratti gratis", value: "5" },
+      { label: "Premium all’anno", value: "29,99 €" },
+      { label: "Accesso bancario", value: "Nessuno" },
+    ],
   },
 
   features: {
