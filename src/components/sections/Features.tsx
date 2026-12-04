@@ -54,12 +54,12 @@ export default function Features({
               </div>
 
               <div className="lg:col-span-5 lg:col-start-8">
-                <div className="mx-auto h-[300px] w-full max-w-[260px] overflow-hidden sm:h-[360px] sm:max-w-[300px]">
+                <div className="mx-auto h-[340px] w-full max-w-[270px] overflow-hidden sm:h-[420px] sm:max-w-[310px]">
                   <Shot
                     locale={locale}
                     name={card.shot}
                     alt={card.alt}
-                    className="rounded-t-[1.75rem] shadow-[0_24px_70px_-28px_rgba(0,0,0,0.4)]"
+                    className="rounded-[2.5rem] shadow-[0_28px_80px_-30px_rgba(0,0,0,0.42)]"
                   />
                 </div>
               </div>

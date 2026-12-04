@@ -22,7 +22,7 @@ export default function Shot({
 }: Props) {
   return (
     <div
-      className={`overflow-hidden bg-black ring-1 ring-black/[0.08] ${className}`}
+      className={`overflow-hidden rounded-[2.25rem] bg-black ring-1 ring-black/[0.08] ${className}`}
     >
       <Image
         src={shot(locale, name)}
