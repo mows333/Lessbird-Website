@@ -18,13 +18,13 @@ export default function FinalCTA({ dict }: { dict: Dictionary }) {
         <div className="mt-8 flex items-center justify-center gap-2">
           <a
             href={APP_STORE_URL}
-            className="inline-flex min-h-[44px] items-center rounded-[11px] bg-white px-4 text-[12px] font-semibold leading-[15px] text-black transition hover:bg-white/90"
+            className="rounded-[11px] bg-white px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-black transition hover:bg-white/90"
           >
             {dict.cta.primary}
           </a>
           <a
             href="#pricing"
-            className="inline-flex min-h-[44px] items-center rounded-[11px] bg-[#2b2b2b] px-4 text-[12px] font-semibold leading-[15px] text-white transition hover:bg-[#3a3a3a]"
+            className="rounded-[11px] bg-[#2b2b2b] px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-white transition hover:bg-[#3a3a3a]"
           >
             {dict.cta.secondary}
           </a>

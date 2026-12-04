@@ -36,7 +36,7 @@ export default function LegalPage({ locale, dict, path, title, doc }: Props) {
           <div className="relative mx-auto flex max-w-3xl items-center justify-between">
             <Link
               href={href(locale, "/")}
-              className="flex min-h-[44px] items-center text-[13px] font-semibold text-muted transition hover:text-foreground"
+              className="text-[13px] font-semibold text-muted transition hover:text-foreground"
             >
               ← {dict.legal.back}
             </Link>

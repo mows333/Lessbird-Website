@@ -48,7 +48,7 @@ export default function LanguageSwitcher({ locale, path, label }: Props) {
         aria-expanded={open}
         aria-haspopup="menu"
         aria-label={label}
-        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-3 text-[14px] font-semibold text-muted transition hover:text-foreground"
+        className="inline-flex items-center gap-1.5 rounded-xl px-3 py-2.5 text-[14px] font-semibold text-muted transition hover:text-foreground"
       >
         <svg
           width="16"
@@ -80,7 +80,7 @@ export default function LanguageSwitcher({ locale, path, label }: Props) {
               hrefLang={l}
               onClick={() => setOpen(false)}
               aria-current={l === locale ? "true" : undefined}
-              className={`flex min-h-[44px] items-center justify-between gap-4 rounded-xl px-3 text-[15px] transition ${
+              className={`flex items-center justify-between gap-4 rounded-xl px-3 py-2.5 text-[15px] transition ${
                 l === locale
                   ? "bg-white/[0.07] font-semibold text-foreground"
                   : "text-muted hover:bg-white/[0.05] hover:text-foreground"

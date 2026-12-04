@@ -62,20 +62,20 @@ export default function Footer({ locale, dict, path }: Props) {
             {columns.map((col) => (
               <div key={col.title}>
                 <p className="eyebrow">{col.title}</p>
-                <ul className="mt-4 flex flex-col">
+                <ul className="mt-4 flex flex-col gap-3">
                   {col.links.map((link) => (
                     <li key={link.label}>
                       {/^(https?:|mailto:)/.test(link.href) ? (
                         <a
                           href={link.href}
-                          className="flex min-h-[40px] items-center text-[15px] break-words text-muted transition hover:text-foreground"
+                          className="text-sm break-words text-muted transition hover:text-foreground"
                         >
                           {link.label}
                         </a>
                       ) : (
                         <Link
                           href={link.href}
-                          className="flex min-h-[40px] items-center text-[15px] text-muted transition hover:text-foreground"
+                          className="text-sm text-muted transition hover:text-foreground"
                         >
                           {link.label}
                         </Link>
@@ -97,14 +97,14 @@ export default function Footer({ locale, dict, path }: Props) {
 
         <div className="mt-12 border-t border-line pt-8">
           <p className="eyebrow">{dict.nav.language}</p>
-          <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1">
+          <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
             {locales.map((l) => (
               <li key={l}>
                 <Link
                   href={href(l, path)}
                   hrefLang={l}
                   aria-current={l === locale ? "true" : undefined}
-                  className={`flex min-h-[40px] items-center text-[15px] transition hover:text-foreground ${
+                  className={`text-sm transition hover:text-foreground ${
                     l === locale ? "font-semibold text-foreground" : "text-muted"
                   }`}
                 >

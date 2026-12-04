@@ -132,7 +132,7 @@ export default function Pricing({ dict }: { dict: Dictionary }) {
 
                   <a
                     href={APP_STORE_URL}
-                    className="inline-flex min-h-[44px] shrink-0 items-center self-start rounded-[11px] bg-white px-4 text-[12px] font-semibold leading-[15px] text-black transition hover:bg-white/90 sm:self-auto"
+                    className="shrink-0 self-start rounded-[11px] bg-white px-3 py-2.5 text-[12px] font-semibold leading-[15px] text-black transition hover:bg-white/90 sm:self-auto"
                   >
                     {pricing.cta} {active.name}
                   </a>
