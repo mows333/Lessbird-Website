@@ -27,26 +27,32 @@ const it: Dictionary = {
     eyebrow: "Il punto",
     title: "I soldi se ne vanno\nraramente di proposito.",
     body: "Se ne vanno perché una prova gratuita scade, perché un preavviso passa, o perché una rata continua quando è già saldata. Molt te lo dice prima — con queste parole esatte.",
+    premiumLabel: "Premium",
+    note: "Gli avvisi anticipati — fine prova e preavviso — fanno parte di Molt Premium. Cosa viene addebitato oggi o domani, Molt te lo dice sempre.",
     items: [
       {
         when: "Un giorno prima",
         title: "La prova finisce: Notion",
         body: "Domani verranno addebitati 9,99 €. Disdici ora se non vuoi pagare.",
+              premium: true,
       },
       {
         when: "Una settimana prima",
         title: "Preavviso: palestra",
         body: "Il preavviso scade tra una settimana (3 mesi).",
+              premium: true,
       },
       {
         when: "La sera prima",
         title: "Domani: 3 addebiti",
         body: "47,80 € — Spotify, assicurazione casa e altri.",
+              premium: false,
       },
       {
         when: "Quando è finita",
         title: "Saldato: iPhone 15",
         body: "L'ultima rata è passata — 41,60 € al mese tornano liberi.",
+              premium: false,
       },
     ],
   },

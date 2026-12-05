@@ -29,26 +29,32 @@ const de: Dictionary = {
     eyebrow: "Der Punkt",
     title: "Geld geht selten\nmit Absicht weg.",
     body: "Es geht weg, weil eine Testphase durchläuft, eine Frist verstreicht oder eine Rate weiterläuft, die längst bezahlt ist. Molt sagt vorher Bescheid — in genau diesen Worten.",
+    premiumLabel: "Premium",
+    note: "Die Vorwarnungen — Testphase und Kündigungsfrist — gehören zu Molt Premium. Was heute oder morgen abgebucht wird, meldet Molt immer.",
     items: [
       {
         when: "Einen Tag vorher",
         title: "Testphase endet: Notion",
         body: "Morgen wird 9,99 € fällig. Jetzt kündigen, wenn du nicht zahlen willst.",
+              premium: true,
       },
       {
         when: "Eine Woche vorher",
         title: "Kündigungsfrist: Fitnessstudio",
         body: "In einer Woche endet die Kündigungsfrist (3 Monate).",
+              premium: true,
       },
       {
         when: "Am Abend davor",
         title: "Morgen: 3 Abbuchungen",
         body: "47,80 € — Spotify, Hausrat und weitere.",
+              premium: false,
       },
       {
         when: "Wenn es vorbei ist",
         title: "Abbezahlt: iPhone 15",
         body: "Die letzte Rate ist durch — 41,60 € im Monat werden frei.",
+              premium: false,
       },
     ],
   },

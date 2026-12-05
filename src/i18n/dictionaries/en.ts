@@ -32,26 +32,32 @@ const en = {
     eyebrow: "The point",
     title: "Money rarely leaves\non purpose.",
     body: "It leaves because a free trial runs out, a notice period slips past, or an instalment keeps going after it is paid off. Molt tells you first — in exactly these words.",
+    premiumLabel: "Premium",
+    note: "The advance warnings — trial ending and notice period — are part of Molt Premium. What is due today or tomorrow, Molt always tells you.",
     items: [
       {
         when: "One day before",
         title: "Trial ending: Notion",
         body: "9.99 € is due tomorrow. Cancel now if you don't want to pay.",
+              premium: true,
       },
       {
         when: "One week before",
         title: "Notice period: Gym",
         body: "The notice period ends in one week (3 months).",
+              premium: true,
       },
       {
         when: "The evening before",
         title: "Tomorrow: 3 payments",
         body: "47.80 € — Spotify, home insurance and more.",
+              premium: false,
       },
       {
         when: "When it's over",
         title: "Paid off: iPhone 15",
         body: "The last instalment is through — 41.60 € a month is yours again.",
+              premium: false,
       },
     ],
   },

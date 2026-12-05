@@ -28,9 +28,16 @@ export default function Alerts({ dict }: { dict: Dictionary }) {
           {dict.alerts.items.map((item, i) => (
             <Reveal key={item.title} delay={i * 70}>
               <div className="flex h-full flex-col">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-muted-2">
-                  {item.when}
-                </p>
+                <div className="flex items-center gap-3">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-muted-2">
+                    {item.when}
+                  </p>
+                  {item.premium && (
+                    <span className="rounded-full bg-foreground px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.1em] text-white">
+                      {dict.alerts.premiumLabel}
+                    </span>
+                  )}
+                </div>
 
                 {/* Die Karte ist bewusst eine iOS-Mitteilung, kein Werbekasten. */}
                 <div className="mt-3 flex flex-1 items-start gap-3.5 rounded-[1.25rem] bg-bg-elevated p-4 sm:p-5">
@@ -53,6 +60,14 @@ export default function Alerts({ dict }: { dict: Dictionary }) {
             </Reveal>
           ))}
         </div>
+
+        {/* Welche davon Premium sind, gehört hierhin und nicht ins
+            Kleingedruckte — sonst steht es erst in der App. */}
+        <Reveal>
+          <p className="mt-10 max-w-xl text-pretty text-[14px] leading-relaxed text-muted-2">
+            {dict.alerts.note}
+          </p>
+        </Reveal>
       </div>
     </section>
   );

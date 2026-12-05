@@ -27,26 +27,32 @@ const fr: Dictionary = {
     eyebrow: "L'essentiel",
     title: "L'argent part rarement\nde votre plein gré.",
     body: "Il part parce qu'un essai gratuit arrive à terme, parce qu'un préavis passe, ou parce qu'une mensualité continue alors qu'elle est soldée. Molt vous le dit avant — dans ces termes exactement.",
+    premiumLabel: "Premium",
+    note: "Les alertes anticipées — fin d'essai et préavis — font partie de Molt Premium. Ce qui est prélevé aujourd'hui ou demain, Molt le signale toujours.",
     items: [
       {
         when: "La veille",
         title: "Fin de l'essai : Notion",
         body: "9,99 € seront prélevés demain. Résiliez maintenant si vous ne voulez pas payer.",
+              premium: true,
       },
       {
         when: "Une semaine avant",
         title: "Préavis : salle de sport",
         body: "Le préavis se termine dans une semaine (3 mois).",
+              premium: true,
       },
       {
         when: "La veille au soir",
         title: "Demain : 3 prélèvements",
         body: "47,80 € — Spotify, assurance habitation et d'autres.",
+              premium: false,
       },
       {
         when: "Quand c'est fini",
         title: "Soldé : iPhone 15",
         body: "La dernière mensualité est passée — 41,60 € par mois se libèrent.",
+              premium: false,
       },
     ],
   },
